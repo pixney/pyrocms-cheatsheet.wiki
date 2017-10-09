@@ -11,3 +11,21 @@
     ]
 ]
 ```
+
+### Migration example
+
+```
+$imageField = $this->fields()->create([
+    "name"        => "Contact Block Image",
+    "slug"        => "contact_block_image",
+    "description" => "",
+    "locked"      => false,
+    "type"        => "anomaly.field_type.image",
+    "namespace"   => "grid",
+    "config"      => [
+        "folders"      => null,
+        "aspect_ratio" => "1:1",
+        "min_height"   => 400,
+    ],
+]);
+```

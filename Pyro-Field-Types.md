@@ -39,6 +39,16 @@
 ]
 ```
 
+# Email Field Type
+```
+"example" => [
+    "type"   => "anomaly.field_type.email",
+    "config" => [
+        "default_value" => null
+    ]
+]
+```
+
 ### Example using fields in migrations
 
 ```

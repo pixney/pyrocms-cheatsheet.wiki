@@ -28,6 +28,17 @@
 ]
 ```
 
+## Text Field Type
+```
+"example" => [
+    "type"   => "anomaly.field_type.text",
+    "config" => [
+        "type"          => "text",
+        "default_value" => null,
+    ]
+]
+```
+
 ### Example using fields in migrations
 
 ```

@@ -12,7 +12,7 @@
 ]
 ```
 
-### Migration example
+### Example using fields in migrations
 
 ```
 $imageField = $this->fields()->create([

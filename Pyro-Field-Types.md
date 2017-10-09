@@ -12,6 +12,22 @@
 ]
 ```
 
+## WYSIWYG Field Type
+```
+"example" => [
+    "type"   => "anomaly.field_type.wysiwyg",
+    "config" => [
+        "default_value" => null,
+        "configuration" => "default",
+        "line_breaks"   => false,
+        "sync"          => true,
+        "height"        => 500,
+        "buttons"       => [],
+        "plugins"       => [],
+    ]
+]
+```
+
 ### Example using fields in migrations
 
 ```
